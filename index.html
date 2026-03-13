@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tradutor</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+<!-- TELA INICIAL -->
+
+<div id="home" class="tela ativa">
+
+<h1>Tradutor</h1>
+
+<button class="card" onclick="abrirTela('ingles')">
+🇺🇸 Português → Inglês
+</button>
+
+<button class="card" onclick="abrirTela('mandarim')">
+🇨🇳 Português → Mandarim
+</button>
+
+</div>
+
+
+<!-- TELA INGLES -->
+
+<div id="ingles" class="tela">
+
+<div class="topo">
+
+<button class="voltar" onclick="abrirTela('home')">⬅</button>
+
+<h2>🇺🇸 Inglês</h2>
+
+</div>
+
+<textarea id="textoPT_EN" placeholder="Digite em português"></textarea>
+
+<button onclick="traduzir('pt','en','textoPT_EN','resultadoEN')">
+Traduzir
+</button>
+
+<div class="resultado" id="resultadoEN"></div>
+
+<button class="ouvir" onclick="falar('resultadoEN','en-US')">
+🔊 Ouvir
+</button>
+
+</div>
+
+
+<!-- TELA MANDARIM -->
+
+<div id="mandarim" class="tela">
+
+<div class="topo">
+
+<button class="voltar" onclick="abrirTela('home')">⬅</button>
+
+<h2>🇨🇳 Mandarim</h2>
+
+</div>
+
+<textarea id="textoPT_ZH" placeholder="Digite em português"></textarea>
+
+<button onclick="traduzir('pt','zh','textoPT_ZH','resultadoZH')">
+Traduzir
+</button>
+
+<div class="resultado" id="resultadoZH"></div>
+
+<button class="ouvir" onclick="falar('resultadoZH','zh-CN')">
+🔊 Ouvir
+</button>
+
+</div>
+
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
